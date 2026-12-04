@@ -1,0 +1,6 @@
+{"id":"6748451240264420610","title":"#jassmanak #lehanga #leenabhushan","uploader":"leenabhushan","duration":13,"thumbnail":"https://p16-sign.tiktokcdn.com/cover.jpeg","extractor_key":"TikTok","webpage_url":"https://www.tiktok.com/@leenabhushan/video/6748451240264420610",
+"formats":[
+{"format_id":"download_addr-0","ext":"mp4","vcodec":"h264","acodec":"aac","width":720,"height":1280,"format_note":"watermarked","protocol":"https"},
+{"format_id":"play_addr-0","ext":"mp4","vcodec":"h264","acodec":"aac","width":576,"height":1024,"tbr":900,"filesize":1500000,"protocol":"https"},
+{"format_id":"bytevc1_1080p_1000-0","ext":"mp4","vcodec":"h265","acodec":"aac","width":1080,"height":1920,"tbr":1200,"filesize":2000000,"protocol":"https"}
+]}

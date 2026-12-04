@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The window is dark navy from the first frame, matching the UniDown UI (no white flash). -->
+    <style name="Theme.UniDown" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:colorAccent">@color/brand_violet</item>
+    </style>
+</resources>

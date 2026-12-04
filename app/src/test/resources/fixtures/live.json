@@ -1,0 +1,1 @@
+{"id":"live1","title":"Live now","is_live":true,"live_status":"is_live","extractor_key":"Youtube","webpage_url":"https://www.youtube.com/watch?v=live1","formats":[{"format_id":"95","ext":"mp4","vcodec":"avc1","acodec":"mp4a","height":720,"width":1280,"protocol":"m3u8_native"}]}

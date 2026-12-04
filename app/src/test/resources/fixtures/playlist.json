@@ -1,0 +1,5 @@
+{"_type":"playlist","id":"1234","title":"A post with two videos","playlist_count":2,"webpage_url":"https://x.com/user/status/1234",
+"entries":[
+{"id":"1234-1","title":"First clip","duration":5,"extractor_key":"Twitter","webpage_url":"https://x.com/user/status/1234","formats":[{"format_id":"http-832","ext":"mp4","width":480,"height":270,"tbr":832,"protocol":"https"},{"format_id":"http-2176","ext":"mp4","width":1280,"height":720,"tbr":2176,"protocol":"https"}]},
+{"id":"1234-2","title":"Second clip","duration":7,"formats":[{"format_id":"http-832","ext":"mp4","height":270,"protocol":"https"}]}
+]}

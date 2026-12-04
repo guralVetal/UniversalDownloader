@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UniDown launcher background: blue → indigo → violet → orange sweep with a soft highlight. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108H0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="10" android:startY="6" android:endX="100" android:endY="104">
+                <item android:offset="0" android:color="#FF1E8BFF" />
+                <item android:offset="0.32" android:color="#FF5A3CF0" />
+                <item android:offset="0.58" android:color="#FF7445F5" />
+                <item android:offset="0.8" android:color="#FFB14ADB" />
+                <item android:offset="1" android:color="#FFFF6A3D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- depth: darker core so the light mark pops -->
+    <path android:pathData="M0,0h108v108H0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial"
+                android:centerX="54" android:centerY="56" android:gradientRadius="46">
+                <item android:offset="0" android:color="#592A1580" />
+                <item android:offset="1" android:color="#002A1580" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- gloss -->
+    <path android:pathData="M0,0h108v108H0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial"
+                android:centerX="34" android:centerY="22" android:gradientRadius="44">
+                <item android:offset="0" android:color="#33FFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

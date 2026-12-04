@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Android 8–9 only: finished files in the public Downloads folder -->
+    <external-path name="downloads" path="Download/" />
+    <!-- diagnostic log shared from Settings -->
+    <files-path name="logs" path="logs/" />
+</paths>

@@ -1,0 +1,5 @@
+{"id":"62986583","title":"Ecclesia Militans","uploader":"E.T. ExTerrestrial Music","duration":143.216,"thumbnail":"https://i1.sndcdn.com/artworks-original.jpg","extractor_key":"Soundcloud","webpage_url":"https://soundcloud.com/ethmusic/lostin-powers-she-so-heavy",
+"formats":[
+{"format_id":"http_mp3_128","ext":"mp3","vcodec":"none","acodec":"mp3","abr":128,"protocol":"http"},
+{"format_id":"hls_opus_64","ext":"opus","vcodec":"none","acodec":"opus","abr":64,"protocol":"m3u8_native"}
+]}

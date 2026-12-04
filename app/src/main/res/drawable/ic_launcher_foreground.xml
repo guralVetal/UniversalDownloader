@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UniDown mark: a bold "U" holding a download arrow, above a tray. Kept inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.8" android:scaleY="0.8">
+        <!-- soft shadow under the mark -->
+        <path android:pathData="M38,29 L38,50 A16,16 0 0 0 70,50 L70,29"
+            android:strokeWidth="11" android:strokeLineCap="round"
+            android:strokeColor="#33140A4D" />
+        <!-- U -->
+        <path android:pathData="M38,27 L38,48 A16,16 0 0 0 70,48 L70,27"
+            android:strokeWidth="11" android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear"
+                    android:startX="34" android:startY="22" android:endX="74" android:endY="70">
+                    <item android:offset="0" android:color="#FFFFFFFF" />
+                    <item android:offset="0.55" android:color="#FFE6DAFF" />
+                    <item android:offset="1" android:color="#FFBE9BFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- arrow -->
+        <path android:pathData="M54,32 L54,52 M47.5,46 L54,52.5 L60.5,46"
+            android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear"
+                    android:startX="54" android:startY="30" android:endX="54" android:endY="56">
+                    <item android:offset="0" android:color="#FFFFFFFF" />
+                    <item android:offset="1" android:color="#FFEDE5FF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- tray -->
+        <path android:pathData="M36,74 L36,77 Q36,82 41,82 L67,82 Q72,82 72,77 L72,74"
+            android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear"
+                    android:startX="34" android:startY="78" android:endX="74" android:endY="78">
+                    <item android:offset="0" android:color="#FFFFFFFF" />
+                    <item android:offset="0.6" android:color="#FFEBDDFF" />
+                    <item android:offset="1" android:color="#FFFFD2C6" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
